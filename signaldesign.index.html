@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Signal Design | Tarifs Officiels</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Bungee&family=Rajdhani:wght@500;700&family=Syncopate:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    
+    <style>
+        :root {
+            --primary: #a020f0;
+            --accent: #00d4ff;
+            --gold: #ffd700;
+            --tiktok: #ff0050;
+            --whatsapp: #25d366;
+            --signal: #3a76f0;
+            --potato: #ff8c00;
+        }
+
+        body, html {
+            margin: 0; padding: 0;
+            font-family: 'Rajdhani', sans-serif;
+            background: #080810;
+            color: white;
+            min-height: 100vh;
+            overflow-x: hidden;
+        }
+
+        /* --- BACKGROUND ANIMÉ --- */
+        .bg-vibe {
+            position: fixed; top: 0; left: 0; width: 100%; height: 100%;
+            background: radial-gradient(circle at center, #1a0b3a 0%, #05050a 100%);
+            z-index: -1;
+        }
+        .blob {
+            position: absolute; width: 400px; height: 400px;
+            background: var(--primary); filter: blur(150px);
+            opacity: 0.2; border-radius: 50%;
+            animation: move 20s infinite alternate;
+        }
+
+        @keyframes move {
+            from { transform: translate(-20%, -20%); }
+            to { transform: translate(100%, 80%); }
+        }
+
+        .container {
+            max-width: 480px;
+            margin: 0 auto;
+            padding: 50px 15px;
+            text-align: center;
+        }
+
+        /* --- LOGO FLOTTANT --- */
+        #mainLogo {
+            height: 120px;
+            filter: drop-shadow(0 0 20px var(--primary));
+            margin-bottom: 10px;
+        }
+
+        .hero-title {
+            font-family: 'Syncopate', sans-serif;
+            font-size: 0.8rem;
+            letter-spacing: 3px;
+            margin-bottom: 40px;
+            display: flex; align-items: center; justify-content: center; gap: 8px;
+            color: var(--accent);
+        }
+
+        /* --- CARTES DE PRIX --- */
+        .price-card {
+            background: rgba(255, 255, 255, 0.04);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 20px;
+            padding: 20px;
+            margin-bottom: 30px;
+            text-align: left;
+        }
+
+        .cat-title {
+            font-family: 'Bungee', cursive;
+            color: var(--gold);
+            font-size: 0.9rem;
+            margin: 0 0 15px 0;
+            text-transform: uppercase;
+            border-left: 4px solid var(--primary);
+            padding-left: 10px;
+        }
+
+        .price-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 12px 0;
+            border-bottom: 1px solid rgba(255,255,255,0.05);
+            font-weight: 700;
+            text-transform: uppercase;
+            font-size: 1rem;
+        }
+        .price-row:last-child { border-bottom: none; }
+
+        .tag {
+            background: white;
+            color: black;
+            padding: 4px 12px;
+            border-radius: 5px;
+            font-family: 'Bungee', cursive;
+            font-size: 0.8rem;
+            min-width: 65px;
+            text-align: center;
+            box-shadow: 3px 3px 0px var(--primary);
+        }
+
+        /* --- BOUTONS CONTACT --- */
+        .contact-grid {
+            display: grid;
+            gap: 12px;
+            margin-top: 20px;
+        }
+
+        .btn-link {
+            text-decoration: none;
+            color: white;
+            display: flex;
+            align-items: center;
+            padding: 16px 20px;
+            border-radius: 15px;
+            background: rgba(255, 255, 255, 0.06);
+            border: 1px solid rgba(255,255,255,0.1);
+            font-weight: 700;
+            transition: 0.3s;
+        }
+        .btn-link i { font-size: 1.4rem; margin-right: 15px; width: 25px; }
+        
+        .btn-link:hover {
+            transform: scale(1.03);
+            background: white;
+            color: black;
+        }
+
+        /* Border accents */
+        .link-pt { border-right: 4px solid var(--potato); }
+        .link-sg { border-right: 4px solid var(--signal); }
+        .link-wa { border-right: 4px solid var(--whatsapp); }
+        .link-tk { border-right: 4px solid var(--tiktok); }
+
+        footer { margin-top: 50px; opacity: 0.4; font-size: 0.7rem; font-weight: bold; }
+
+    </style>
+</head>
+<body>
+
+    <div class="bg-vibe"><div class="blob"></div></div>
+
+    <div class="container">
+        <img src="https://i.postimg.cc/WpFrSKdv/IMG-3206.png" id="mainLogo" alt="Logo">
+        
+        <div class="hero-title">
+            DESIGNER GRAPHIQUE NUMÉRO 1 <i class="fas fa-check-circle"></i>
+        </div>
+
+        <div class="price-card">
+            <h2 class="cat-title">Design & Création</h2>
+            <div class="price-row">Logo Personnalisé <span class="tag">30€</span></div>
+            <div class="price-row">Flyer Personnalisé <span class="tag">30€</span></div>
+            <div class="price-row">Logo Animé <span class="tag">50€</span></div>
+            <div class="price-row">Flyer Animé <span class="tag">60€</span></div>
+            <div class="price-row">Bannière <span class="tag">30€</span></div>
+            <div class="price-row">Stickers Open/Close <span class="tag">20€</span></div>
+            <div class="price-row">Lens Snap <span class="tag">25€</span></div>
+        </div>
+
+        <div class="price-card">
+            <h2 class="cat-title">Web & Apps</h2>
+            <div class="price-row">Mini Application Simple <span class="tag">200€</span></div>
+            <div class="price-row">Mini Application Premium <span class="tag">350€</span></div>
+            <div class="price-row">Site Internet <span class="tag">400€</span></div>
+            <div class="price-row">Impression <span class="tag">Devis</span></div>
+        </div>
+
+        <div class="price-card">
+            <h2 class="cat-title">Packs & Abonnements</h2>
+            <div class="price-row">Pack Flyer <span class="tag">80€</span></div>
+            <div class="price-row">Pack Snapchat <span class="tag">120€</span></div>
+            <div class="price-row">Pack Telegram <span class="tag">160€</span></div>
+            <div class="price-row">Abonnement 2 Mois <span class="tag">180€</span></div>
+            <div class="price-row">Abonnement 5 Mois <span class="tag">360€</span></div>
+            <div class="price-row">Abonnement 1 An <span class="tag">540€</span></div>
+            <div class="price-row">Pack Personnalisé <span class="tag">Devis</span></div>
+        </div>
+
+        <div class="contact-grid">
+            <a href="https://tutuduanyu.org/signaldesigner" class="btn-link link-pt"><i class="fas fa-bullhorn"></i> Canal Potato</a>
+            <a href="https://tutuduanyu.org/signal444" class="btn-link link-pt"><i class="fas fa-paper-plane"></i> Contact Potato</a>
+            <a href="https://signal.me/#eu/fHS38JFA0DO57Jj0e5jPQzA08P2asCdAeBoEuAboXuVvC6N2NxBOg7gJDN0vP-nt" class="btn-link link-sg"><i class="fas fa-comment-dots"></i> Contact Signal</a>
+            <a href="https://wa.me/33748423287" class="btn-link link-wa"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+            <a href="https://www.tiktok.com/@signaldesign?_r=1&_t=ZN-94nZeTpq2RK" class="btn-link link-tk"><i class="fab fa-tiktok"></i> TikTok @signaldesign</a>
+        </div>
+
+        <footer>
+            © 2026 SIGNAL DESIGN STUDIO • ALL RIGHTS RESERVED
+        </footer>
+    </div>
+
+    <script>
+        // Animation Flottaison Logo
+        gsap.to("#mainLogo", {
+            y: -15,
+            duration: 2.5,
+            repeat: -1,
+            yoyo: true,
+            ease: "power1.inOut"
+        });
+
+        // Apparition en cascade des cartes
+        gsap.from(".price-card", {
+            opacity: 0,
+            x: -20,
+            stagger: 0.2,
+            duration: 1,
+            ease: "power2.out"
+        });
+    </script>
+</body>
+</html>
